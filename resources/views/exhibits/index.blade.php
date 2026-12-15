@@ -66,6 +66,16 @@
                         @endif
                         <span class="image-index">EXHIBIT / {{ str_pad((string) $exhibit->id, 3, '0', STR_PAD_LEFT) }}</span>
                     </a>
+                    @if ($exhibit->image_credit && $exhibit->image_source_url)
+                        <div class="card-image-attribution">
+                            الصورة:
+                            <a href="{{ $exhibit->image_source_url }}" target="_blank" rel="noopener noreferrer">{{ $exhibit->image_credit }}</a>
+                            @if ($exhibit->image_license && $exhibit->image_license_url)
+                                <span>·</span>
+                                <a href="{{ $exhibit->image_license_url }}" target="_blank" rel="noopener noreferrer">{{ $exhibit->image_license }}</a>
+                            @endif
+                        </div>
+                    @endif
                     <div class="card-body">
                         <div class="card-meta">
                             <span class="type-badge {{ $exhibit->exhibit_type === 'speculative' ? 'type-speculative' : 'type-historical' }}">{{ $exhibit->exhibit_type === 'speculative' ? 'تصور مستقبلي' : 'ابتكار تاريخي' }}</span>

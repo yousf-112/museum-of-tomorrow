@@ -76,6 +76,25 @@ class ExhibitPagesTest extends TestCase
         $response->assertSee('هذه القطعة تصور مستقبلي متخيّل');
     }
 
+    public function test_home_page_displays_photo_credit_and_license_with_each_card(): void
+    {
+        $this->createExhibit([
+            'title' => 'قطعة بصورة مرخصة',
+            'image_path' => 'https://example.test/exhibit.jpg',
+            'image_credit' => 'Museum Photographer',
+            'image_source_url' => 'https://example.test/source',
+            'image_license' => 'CC BY 4.0',
+            'image_license_url' => 'https://creativecommons.org/licenses/by/4.0/',
+        ]);
+
+        $response = $this->get('/');
+
+        $response->assertOk();
+        $response->assertSee('Museum Photographer');
+        $response->assertSee('CC BY 4.0');
+        $response->assertSee('https://creativecommons.org/licenses/by/4.0/');
+    }
+
     public function test_image_attribution_is_visible_when_an_exhibit_has_a_photo(): void
     {
         $exhibit = $this->createExhibit([
