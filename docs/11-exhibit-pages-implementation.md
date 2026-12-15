@@ -19,7 +19,7 @@
 
 - `index()` تستدعي `Exhibit::all()` وتجلب كل القطع، ثم تمررها إلى `exhibits.index`.
 - `show($id)` تستدعي `Exhibit::findOrFail($id)` وتعرض السجل المحدد في `exhibits.show`.
-- إذا لم يوجد سجل بالمعرّف المطلوب، يعيد Laravel استجابة 404.
+- إذا لم يوجد سجل بالمعرّف المطلوب، يعيد Laravel استجابة 404 ويعرض القالب العربي المخصص `resources/views/errors/404.blade.php` مع رابط للعودة إلى قاعة المعروضات.
 
 ## 3. صفحات Blade
 

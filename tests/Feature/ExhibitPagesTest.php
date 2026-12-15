@@ -59,7 +59,11 @@ class ExhibitPagesTest extends TestCase
 
     public function test_missing_exhibit_returns_not_found(): void
     {
-        $this->get('/exhibits/9999')->assertNotFound();
+        $response = $this->get('/exhibits/9999');
+
+        $response->assertNotFound();
+        $response->assertSee('هذه القطعة غير موجودة في المتحف.');
+        $response->assertSee('العودة إلى المعروضات');
     }
 
     public function test_speculative_exhibit_is_clearly_labelled(): void
