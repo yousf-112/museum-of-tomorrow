@@ -1,7 +1,7 @@
 # تصميم قاعدة البيانات الأولي
 ## متحف المستقبل | Museum of Tomorrow
 
-**الحالة:** تم تطبيق التصميم في Migration `create_exhibits_table` ضمن `database/migrations`، مع Model باسم `Exhibit`.
+**الحالة:** مطبق ومختبر آلياً. تم إنشاء Migration `create_exhibits_table` وModel باسم `Exhibit`، ونجحت اختبارات التخزين على SQLite وعمليات Migration على MySQL 8.0.
 
 ## 1. قرار التصميم
 
