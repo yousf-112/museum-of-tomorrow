@@ -8,6 +8,6 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // Curated exhibit content will be added after its historical sources are reviewed.
+        $this->call(ExhibitSeeder::class);
     }
 }

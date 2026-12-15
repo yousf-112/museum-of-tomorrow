@@ -49,6 +49,8 @@
 - [سجل القرارات](docs/DECISIONS.md)
 - [تأسيس Laravel وتشغيل المشروع](docs/08-laravel-foundation.md)
 - [قاعدة بيانات المعروضات وملفات Migration](docs/09-database-migrations.md)
+- [المعروضات الأولية ومصادر المحتوى والصور](docs/10-initial-exhibits-and-sources.md)
+- [تنفيذ صفحات المعروضات](docs/11-exhibit-pages-implementation.md)
 - [إشعارات المكونات الخارجية](docs/THIRD-PARTY-NOTICES.md)
 
 ## حالة التنفيذ
@@ -59,7 +61,7 @@
 | Phase 2 – تصميم الواجهات | مكتملة – نظام التصميم ومواصفات الشاشات والمخططات الهيكلية |
 | Phase 3 – تأسيس مشروع Laravel | مكتملة في CI – التحقق المحلي مطلوب |
 | Phase 4 – قاعدة البيانات | مكتملة – Migration وModel واجتياز اختبارات SQLite وMySQL 8.0 |
-| Phase 5 – الوظائف الأساسية | لم تبدأ |
+| Phase 5 – الوظائف الأساسية | قيد التحقق – قائمة المعروضات والتفاصيل والمحتوى الأولي مضافة |
 | Phase 6 – الاختبار والتسليم | لم تبدأ |
 
 ## مبدأ العمل

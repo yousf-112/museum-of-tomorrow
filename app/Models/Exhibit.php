@@ -14,6 +14,10 @@ class Exhibit extends Model
         'evolution',
         'importance',
         'image_path',
+        'image_credit',
+        'image_source_url',
+        'image_license',
+        'image_license_url',
         'exhibit_type',
     ];
 }
