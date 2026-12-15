@@ -2,7 +2,7 @@
 ## متحف المستقبل | Museum of Tomorrow
 
 **المرحلة:** Phase 4 – Database  
-**الحالة:** مكتملة في CI. نجحت اختبارات SQLite، كما نُفذت Migration على MySQL 8.0 بنجاح.
+**الحالة:** مكتملة في CI. نجحت اختبارات SQLite، ونُفذت كل ملفات Migration على MySQL 8.0، ثم نجح Seeder في إدخال القطع الأولية.
 
 ## 1. قاعدة البيانات
 
@@ -75,7 +75,7 @@ php artisan migrate:rollback
 
 كما يحتوي GitHub Actions على مهمتين منفصلتين: اختبارات Model وMigration على SQLite، ومهمة مستقلة لتشغيل Migration والتحقق من حالتها على MySQL 8.0. نجحت المهمتان في التشغيل المرتبط بالنسخة الحالية.
 
-رابط نتيجة GitHub Actions: https://github.com/yousf-112/museum-of-tomorrow/actions/runs/49584777329
+رابط نتيجة GitHub Actions للمرحلة الرابعة والخامسة: https://github.com/yousf-112/museum-of-tomorrow/actions/runs/49588265794
 
 ## 7. بيانات المعروضات
 
