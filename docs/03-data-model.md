@@ -1,7 +1,7 @@
 # تصميم قاعدة البيانات الأولي
 ## متحف المستقبل | Museum of Tomorrow
 
-**الحالة:** تصميم أولي للنسخة الأولى، وسيُحوّل إلى Migration عند تنفيذ مرحلة قاعدة البيانات.
+**الحالة:** تم تطبيق التصميم في Migration `create_exhibits_table` ضمن `database/migrations`، مع Model باسم `Exhibit`.
 
 ## 1. قرار التصميم
 
