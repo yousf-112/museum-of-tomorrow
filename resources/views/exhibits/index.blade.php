@@ -57,7 +57,10 @@
                                     ? $exhibit->image_path
                                     : asset($exhibit->image_path);
                             @endphp
-                            <img class="card-image" src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" loading="lazy">
+                            @if (str_starts_with($imageUrl, 'https://commons.wikimedia.org/wiki/Special:FilePath/'))
+                                @php $imageUrl .= '?width=500'; @endphp
+                            @endif
+                            <img class="card-image" src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" loading="lazy" decoding="async">
                         @else
                             <div class="card-image-placeholder" role="img" aria-label="لا تتوفر صورة لـ {{ $exhibit->title }}">
                                 <span class="placeholder-glyph" aria-hidden="true">M</span>
