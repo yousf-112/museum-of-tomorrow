@@ -3,7 +3,12 @@
     "name": "yousf-112/museum-of-tomorrow",
     "type": "project",
     "description": "Museum of Tomorrow - a university web application built with Laravel 12.",
-    "keywords": ["laravel", "museum", "web-application", "education"],
+    "keywords": [
+        "laravel",
+        "museum",
+        "web-application",
+        "education"
+    ],
     "license": "MIT",
     "require": {
         "php": "^8.2",
@@ -45,6 +50,9 @@
         "sort-packages": true,
         "allow-plugins": {
             "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.2.0"
         }
     },
     "minimum-stability": "stable",
