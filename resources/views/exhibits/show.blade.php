@@ -33,7 +33,10 @@
                     ? $exhibit->image_path
                     : asset($exhibit->image_path);
             @endphp
-            <img src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" class="detail-image">
+            @if (str_starts_with($imageUrl, 'https://commons.wikimedia.org/wiki/Special:FilePath/'))
+                @php $imageUrl .= '?width=1280'; @endphp
+            @endif
+            <img src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" class="detail-image" loading="eager" fetchpriority="high" decoding="async">
         @else
             <div class="detail-image-placeholder" role="img" aria-label="لا تتوفر صورة لـ {{ $exhibit->title }}">
                 <span class="placeholder-glyph" aria-hidden="true">M</span><span>صورة القطعة قيد الإضافة</span>
