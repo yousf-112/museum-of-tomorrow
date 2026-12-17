@@ -54,6 +54,8 @@
 - [تقرير التحقق والاختبارات](docs/12-testing-report.md)
 - [دليل التشغيل المحلي على Windows وXAMPP](docs/13-local-setup-and-smoke-test.md)
 - [إشعارات المكونات الخارجية](docs/THIRD-PARTY-NOTICES.md)
+- [التقرير الجامعي للمشروع](docs/14-university-project-report.md)
+- [دليل العرض والمناقشة](docs/15-project-presentation-guide.md)
 
 ## حالة التنفيذ
 
