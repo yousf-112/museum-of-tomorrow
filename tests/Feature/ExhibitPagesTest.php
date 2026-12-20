@@ -36,7 +36,7 @@ class ExhibitPagesTest extends TestCase
         $response->assertSee('/exhibits/'.$exhibit->id, false);
     }
 
-    public function test_detail_page_shows_the_selected_exhibit_content(): void
+    public function test_detail_page_shows_the_selected_exhibit_content_and_related_items(): void
     {
         $selected = $this->createExhibit([
             'title' => 'قطعة الاختبار المختارة',
@@ -54,7 +54,7 @@ class ExhibitPagesTest extends TestCase
         $response->assertSee('هذه قصة القطعة المختارة.');
         $response->assertSee('هذا وصف تطورها.');
         $response->assertSee('هذا شرح أهميتها.');
-        $response->assertDontSee('قطعة أخرى لا يجب عرضها');
+        $response->assertSee('قطعة أخرى لا يجب عرضها');
     }
 
     public function test_missing_exhibit_returns_not_found(): void
