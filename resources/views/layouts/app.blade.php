@@ -36,7 +36,7 @@
         </div>
         <div class="footer-bottom">
             <span>متحف رقمي للمعرفة والخيال التقني</span>
-            <span>© {{ date('Y') }} Museum of Tomorrow</span>
+            <span>© {{ date('Y') }} متحف المستقبل — جميع الحقوق محفوظة للمهندس يوسف المصري</span>
         </div>
     </footer>
 </body>
