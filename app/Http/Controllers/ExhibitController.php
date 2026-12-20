@@ -18,6 +18,13 @@ class ExhibitController extends Controller
     {
         $exhibit = Exhibit::findOrFail($id);
 
-        return view('exhibits.show', compact('exhibit'));
+        $relatedExhibits = Exhibit::query()
+            ->where('id', '!=', $exhibit->id)
+            ->orderByRaw('CASE WHEN category = ? THEN 0 ELSE 1 END', [$exhibit->category])
+            ->orderBy('id')
+            ->limit(3)
+            ->get();
+
+        return view('exhibits.show', compact('exhibit', 'relatedExhibits'));
     }
 }
