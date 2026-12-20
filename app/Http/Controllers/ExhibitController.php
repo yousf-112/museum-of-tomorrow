@@ -18,12 +18,26 @@ class ExhibitController extends Controller
     {
         $exhibit = Exhibit::findOrFail($id);
 
+        $relatedCategories = match ($exhibit->category) {
+            'الحوسبة' => ['الإنترنت والويب', 'الاتصالات'],
+            'الاتصالات' => ['الحوسبة', 'الإنترنت والويب'],
+            'الروبوتات' => ['الحوسبة', 'التقنيات الغامرة'],
+            'التقنيات الغامرة' => ['الروبوتات', 'الحوسبة'],
+            'المدن المستقبلية' => ['الروبوتات', 'التقنيات الغامرة'],
+            'الإنترنت والويب' => ['الحوسبة', 'الاتصالات'],
+            default => [],
+        };
+
         $relatedExhibits = Exhibit::query()
             ->where('id', '!=', $exhibit->id)
-            ->orderByRaw('CASE WHEN category = ? THEN 0 ELSE 1 END', [$exhibit->category])
-            ->orderBy('id')
-            ->limit(3)
-            ->get();
+            ->get()
+            ->sortBy(function (Exhibit $candidate) use ($relatedCategories): int {
+                $rank = array_search($candidate->category, $relatedCategories, true);
+
+                return $rank === false ? count($relatedCategories) + $candidate->id : $rank;
+            })
+            ->take(3)
+            ->values();
 
         return view('exhibits.show', compact('exhibit', 'relatedExhibits'));
     }
