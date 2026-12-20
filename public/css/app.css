@@ -287,9 +287,6 @@ a:focus-visible,button:focus-visible { outline: 3px solid var(--color-cyan); out
 .hero-glow {
     animation: museumGlow 9s ease-in-out infinite alternate;
 }
-.hero-orbit {
-    animation: museumOrbit 34s linear infinite;
-}
 .eyebrow {
     width: fit-content;
     padding: 7px 12px;
@@ -471,10 +468,6 @@ a:focus-visible,button:focus-visible { outline: 3px solid var(--color-cyan); out
     from { opacity: .72; transform: translateY(-50%) scale(.96); }
     to { opacity: 1; transform: translateY(-50%) scale(1.05); }
 }
-@keyframes museumOrbit {
-    from { rotate: 0deg; }
-    to { rotate: 360deg; }
-}
 
 @media (max-width: 900px) {
     .exhibits-grid { gap: 18px; }
@@ -482,7 +475,6 @@ a:focus-visible,button:focus-visible { outline: 3px solid var(--color-cyan); out
 }
 @media (max-width: 600px) {
     .hero::before { opacity: .16; }
-    .hero-orbit { animation-duration: 48s; }
     .section-heading { padding-bottom: 16px; }
     .exhibits-grid { gap: 18px; }
     .exhibit-card:hover { transform: translateY(-2px); }
