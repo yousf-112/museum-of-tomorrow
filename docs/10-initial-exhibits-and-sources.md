@@ -108,7 +108,45 @@
 - الترخيص المستخدم: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - ملاحظة: الصورة تعرض حاسوب NeXT المرتبط باستضافة أول خادم ويب، كما هو معروض في CERN؛ وليست لقطة شاشة للصفحة الأولى.
 
-## 7. سياسة استخدام الصور
+## 7. معرض الصور والخطوط الزمنية
+
+تعرض صفحات التفاصيل معرضاً إضافياً للصور، مع إظهار صاحب كل صورة ورابط صفحة الملف والترخيص في نافذة العرض. كما تعرض خطاً زمنياً تفاعلياً مبنياً على بيانات القطعة. الصور التوضيحية الحديثة لا تُقدّم على أنها صور تاريخية أصلية.
+
+### صور المعرض الإضافية
+
+| المعروض | الملف | صاحب الصورة | الترخيص |
+|---|---|---|---|
+| IBM PC 5150 | [IBM PC 5150.jpg](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg) | Boffy b | CC BY-SA 3.0 |
+| IBM PC 5150 | [Ibm5150mobo1984black.jpg](https://commons.wikimedia.org/wiki/File:Ibm5150mobo1984black.jpg) | Oligopolism | CC0 1.0 |
+| الهواتف المحمولة | [DynaTAC8000X.jpg](https://commons.wikimedia.org/wiki/File:DynaTAC8000X.jpg) | Redrum0486 | CC BY-SA 3.0 |
+| الهواتف المحمولة | [MicroTAC.jpg](https://commons.wikimedia.org/wiki/File:MicroTAC.jpg) | Redrum0486 | CC BY-SA 3.0 |
+| الروبوتات الصناعية | [Unimate 500 PUMA](https://commons.wikimedia.org/wiki/File:Unimate_500_PUMA_Deutsches_Museum.jpg) | Theoprakt | CC BY-SA 3.0 |
+| الروبوتات الصناعية | [Modern industrial robot](https://commons.wikimedia.org/wiki/File:Modern_industrial_robot_in_action_during_a_technology_exhibition_in_a_large_hall.jpg) | Shixart1985 | CC BY 2.0 |
+| الواقع الافتراضي | [NASA VIVED Headset](https://commons.wikimedia.org/wiki/File:NASA_VIVED_Virtual_Reality_Headset_Prototype_-_1985.jpg) | Ryan Somma | CC BY-SA 2.0 |
+| الواقع الافتراضي | [Oculus Rift CV1](https://commons.wikimedia.org/wiki/File:Oculus-Rift-CV1-Headset-Front.jpg) | Evan-Amos | Public domain |
+| المدينة المستدامة | [Berlin Friedrichstraße Utopia](https://commons.wikimedia.org/wiki/File:Berlin_Friedrichstra%C3%9Fe_Utopia_2048_small_file.jpg) | Aerroscape & Lino Zeddies | CC BY-SA 4.0 |
+| المدينة المستدامة | [Sustainable City](https://commons.wikimedia.org/wiki/File:Sustainable_City.jpg) | La Citta Vita | CC BY-SA 2.0 |
+| الشبكة العنكبوتية | [First Web Server](https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg) | Coolcaesar | CC BY-SA 3.0 |
+| الشبكة العنكبوتية | [Tim Berners-Lee's computer at CERN](https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee%27s_computer_at_CERN.jpg) | Robert Scoble | CC BY 2.0 |
+
+روابط نصوص التراخيص:
+- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+- CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+- CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+- CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+### مصادر تواريخ الخط الزمني
+
+- IBM PC: Computer History Museum – August 12, 1981: https://www.computerhistory.org/tdih/august/12/
+- الهواتف المحمولة: Motorola – Cell Phone Development: https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/cell-phone-development.html
+- Unimate: National Inventors Hall of Fame – George Devol: https://www.invent.org/inductees/george-devol
+- Unimate في بيئة الإنتاج: Computer History Museum – 1961: https://www.computerhistory.org/timeline/1961/
+- Sword of Damocles: Computer History Museum: https://www.computerhistory.org/revolution/input-output/14/356/1888
+- الشبكة العنكبوتية: CERN – The Birth of the Web: https://home.cern/science/computing/the-birth-of-the-web
+- المدن المستدامة: صور التصور المستقبلي موسومة بوضوح على أنها تصورات تصميمية، ولا تمثل جدولاً زمنياً تنبؤياً.
+
+## 8. سياسة استخدام الصور
 
 1. تعرض صفحات القطع اسم صاحب الصورة ورابط صفحة المصدر ورابط الترخيص متى توفرت هذه البيانات.
 2. لا تستخدم صور ذات شروط إعادة استخدام غير واضحة دون مراجعة شروطها.
