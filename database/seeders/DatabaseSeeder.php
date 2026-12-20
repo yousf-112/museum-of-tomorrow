@@ -10,5 +10,6 @@ class DatabaseSeeder extends Seeder
     {
         $this->call(ExhibitSeeder::class);
         $this->call(WorldWideWebExhibitSeeder::class);
+        $this->call(ExhibitEnhancementsSeeder::class);
     }
 }
