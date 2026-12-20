@@ -1236,6 +1236,16 @@ main {
     color: var(--color-gold);
     font-size: 10px;
 }
+.related-card-attribution {
+    color: rgba(169,184,200,.72);
+    font-size: 9px;
+    line-height: 1.65;
+}
+.related-card-attribution a {
+    color: var(--color-cyan);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
 
 @media (max-width: 900px) {
     .gallery-grid,
