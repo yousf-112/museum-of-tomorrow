@@ -43,7 +43,8 @@
 - اسم المتحف والهوية البصرية.
 - القسم التمهيدي الذي يشرح فكرة المتحف.
 - قاعة المعروضات والبطاقات الست.
-- عنوان كل بطاقة وتصنيفها وملخصها.\n- صفحة التفاصيل مع الخط الزمني ومعرض الصور وقسم المعروضات المرتبطة.
+- عنوان كل بطاقة وتصنيفها وملخصها.
+- صفحة التفاصيل مع الخط الزمني ومعرض الصور وقسم المعروضات المرتبطة.
 - الشارة التي تميز الابتكار التاريخي عن التصور المستقبلي.
 - بيانات صاحب الصورة والترخيص عند ظهورها.
 
@@ -88,7 +89,10 @@
 | `app/Models/Exhibit.php` | Model المرتبط بجدول المعروضات. |
 | `database/migrations/*create_exhibits_table.php` | إنشاء جدول المعروضات وحقوله الأساسية. |
 | `database/migrations/*add_image_attribution_to_exhibits_table.php` | إضافة حقول إسناد الصور والتراخيص. |
-| `database/seeders/ExhibitSeeder.php` | إدخال المعروضات الخمس الأساسية. |\n| `database/seeders/WorldWideWebExhibitSeeder.php` | إضافة قطعة الشبكة العنكبوتية العالمية بأمان دون تكرار. |\n| `database/seeders/ExhibitEnhancementsSeeder.php` | تعبئة الخط الزمني ومعرض الصور للقطع الست. |\n| `database/migrations/*add_timeline_and_gallery_to_exhibits_table.php` | إضافة حقلي JSON للخط الزمني ومعرض الصور. |
+| `database/seeders/ExhibitSeeder.php` | إدخال المعروضات الخمس الأساسية. |
+| `database/seeders/WorldWideWebExhibitSeeder.php` | إضافة قطعة الشبكة العنكبوتية العالمية بأمان دون تكرار. |
+| `database/seeders/ExhibitEnhancementsSeeder.php` | تعبئة الخط الزمني ومعرض الصور للقطع الست. |
+| `database/migrations/*add_timeline_and_gallery_to_exhibits_table.php` | إضافة حقلي JSON للخط الزمني ومعرض الصور. |
 | `resources/views/layouts/app.blade.php` | التخطيط العام للترويسة والتذييل واتجاه RTL. |
 | `resources/views/exhibits/index.blade.php` | الصفحة الرئيسية وبطاقات المعروضات. |
 | `resources/views/exhibits/show.blade.php` | صفحة التفاصيل. |
