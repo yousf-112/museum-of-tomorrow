@@ -27,21 +27,27 @@
     @endif
 
     <figure class="detail-image-frame">
-        @if ($exhibit->image_path)
-            @php
-                $imageUrl = str_starts_with($exhibit->image_path, 'http://') || str_starts_with($exhibit->image_path, 'https://')
-                    ? $exhibit->image_path
-                    : asset($exhibit->image_path);
-            @endphp
-            @if (str_starts_with($imageUrl, 'https://commons.wikimedia.org/wiki/Special:FilePath/'))
-                @php $imageUrl .= '?width=1280'; @endphp
+        <div class="detail-image-stage">
+            @if ($exhibit->image_path)
+                @php
+                    $imageUrl = str_starts_with($exhibit->image_path, 'http://') || str_starts_with($exhibit->image_path, 'https://')
+                        ? $exhibit->image_path
+                        : asset($exhibit->image_path);
+                @endphp
+                @if (str_starts_with($imageUrl, 'https://commons.wikimedia.org/wiki/Special:FilePath/'))
+                    @php $imageUrl .= '?width=1280'; @endphp
+                @endif
+                <img src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" class="detail-image" loading="eager" fetchpriority="high" decoding="async">
+            @else
+                <div class="detail-image-placeholder" role="img" aria-label="لا تتوفر صورة لـ {{ $exhibit->title }}">
+                    <span class="placeholder-glyph" aria-hidden="true">M</span><span>صورة القطعة قيد الإضافة</span>
+                </div>
             @endif
-            <img src="{{ $imageUrl }}" alt="{{ $exhibit->title }}" class="detail-image" loading="eager" fetchpriority="high" decoding="async">
-        @else
-            <div class="detail-image-placeholder" role="img" aria-label="لا تتوفر صورة لـ {{ $exhibit->title }}">
-                <span class="placeholder-glyph" aria-hidden="true">M</span><span>صورة القطعة قيد الإضافة</span>
+            <div class="detail-image-overlay" aria-hidden="true">
+                <span>MUSEUM OF TOMORROW</span>
+                <span>EXHIBIT / {{ str_pad((string) $exhibit->id, 3, '0', STR_PAD_LEFT) }}</span>
             </div>
-        @endif
+        </div>
         @if ($exhibit->image_credit && $exhibit->image_source_url)
             <figcaption class="image-attribution">
                 الصورة: <a href="{{ $exhibit->image_source_url }}" target="_blank" rel="noopener noreferrer">{{ $exhibit->image_credit }}</a>
@@ -54,6 +60,12 @@
 </section>
 
 <section class="detail-content section-shell" aria-label="معلومات القطعة">
+    <header class="detail-content-heading">
+        <p class="section-kicker">INSIDE THE EXHIBIT <span>· تفاصيل القطعة</span></p>
+        <h2>ثلاث زوايا لاكتشاف الحكاية</h2>
+        <p>تعرّف إلى بداية الابتكار، وكيف تطوّر، ولماذا ترك أثره في عالمنا.</p>
+    </header>
+    <div class="detail-story-list">
     <article class="detail-section">
         <div class="detail-section-label"><span>01</span> القصة</div>
         <div class="detail-section-content"><h2>كيف بدأت الحكاية؟</h2><p>{{ $exhibit->story }}</p></div>
@@ -66,6 +78,7 @@
         <div class="detail-section-label"><span>03</span> الأهمية</div>
         <div class="detail-section-content"><h2>لماذا تستحق مكاناً في المتحف؟</h2><p>{{ $exhibit->importance }}</p></div>
     </article>
+    </div>
 </section>
 
 <section class="detail-return section-shell">
