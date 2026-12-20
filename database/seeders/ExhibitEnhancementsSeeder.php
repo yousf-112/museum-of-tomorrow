@@ -150,7 +150,7 @@ class ExhibitEnhancementsSeeder extends Seeder
             'بدايات الواقع الافتراضي' => [
                 'timeline' => [
                     [
-                        'date' => '1962',
+                        'date' => 'أواخر الخمسينيات',
                         'title' => 'تجربة Sensorama',
                         'description' => 'طور مورتون هايليغ نموذج Sensorama الذي جمع الصورة والصوت ومؤثرات حسية في محاولة لخلق تجربة مشاهدة غامرة.',
                     ],
@@ -187,7 +187,7 @@ class ExhibitEnhancementsSeeder extends Seeder
                         'credit' => 'Evan-Amos',
                         'source_url' => 'https://commons.wikimedia.org/wiki/File:Oculus-Rift-CV1-Headset-Front.jpg',
                         'license' => 'Public domain',
-                        'license_url' => 'https://creativecommons.org/publicdomain/zero/1.0/',
+                        'license_url' => 'https://creativecommons.org/publicdomain/mark/1.0/',
                     ],
                 ],
             ],
