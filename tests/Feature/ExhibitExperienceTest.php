@@ -44,6 +44,8 @@ class ExhibitExperienceTest extends TestCase
         $response->assertSee('30 أبريل 1993');
         $response->assertSee('First_Web_Server.jpg');
         $response->assertSee('معروضات قد تهمك');
+        $response->assertSee('IBM PC 5150 والحاسوب الشخصي');
+        $response->assertSee('تطور الهواتف المحمولة');
         $response->assertSee('data-gallery-open', false);
         $response->assertSee('gallery-dialog', false);
     }
