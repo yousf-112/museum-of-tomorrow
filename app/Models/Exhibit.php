@@ -19,5 +19,12 @@ class Exhibit extends Model
         'image_license',
         'image_license_url',
         'exhibit_type',
+        'timeline',
+        'gallery',
+    ];
+
+    protected $casts = [
+        'timeline' => 'array',
+        'gallery' => 'array',
     ];
 }
