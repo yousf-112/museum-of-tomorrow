@@ -48,11 +48,6 @@
     };
 
     triggers.forEach((trigger, index) => {
-        const thumbnail = trigger.querySelector('img');
-        if (thumbnail && trigger.dataset.galleryImage) {
-            thumbnail.src = withWidth(trigger.dataset.galleryImage, 760);
-        }
-
         trigger.addEventListener('click', (event) => {
             event.preventDefault();
             renderImage(index);
