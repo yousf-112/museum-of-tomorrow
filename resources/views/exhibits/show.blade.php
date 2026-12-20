@@ -81,6 +81,132 @@
     </div>
 </section>
 
+@if (is_array($exhibit->timeline) && count($exhibit->timeline) > 0)
+<section class="detail-timeline section-shell" aria-labelledby="timeline-title">
+    <header class="feature-section-heading">
+        <p class="section-kicker">THE JOURNEY <span>· التسلسل الزمني</span></p>
+        <h2 id="timeline-title">رحلة القطعة عبر الزمن</h2>
+        <p>محطات تساعدك على تتبع الفكرة وتحوّلاتها وتأثيرها.</p>
+    </header>
+    <ol class="timeline-list">
+        @foreach ($exhibit->timeline as $event)
+            <li class="timeline-item">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-entry" @if ($loop->first) open @endif>
+                    <summary>
+                        <span class="timeline-date">{{ $event['date'] }}</span>
+                        <span class="timeline-event-title">{{ $event['title'] }}</span>
+                        <span class="timeline-toggle" aria-hidden="true">+</span>
+                    </summary>
+                    <p>{{ $event['description'] }}</p>
+                </details>
+            </li>
+        @endforeach
+    </ol>
+    @if ($exhibit->exhibit_type === 'speculative')
+        <p class="timeline-disclaimer">هذا التسلسل مسار تخيلي للتصميم والتفكير، وليس جدولاً زمنياً لتنبؤات مؤكدة.</p>
+    @endif
+</section>
+@endif
+
+@if (is_array($exhibit->gallery) && count($exhibit->gallery) > 0)
+<section class="detail-gallery section-shell" aria-labelledby="gallery-title">
+    <header class="feature-section-heading">
+        <p class="section-kicker">VISUAL ARCHIVE <span>· الأرشيف البصري</span></p>
+        <h2 id="gallery-title">معرض الصور</h2>
+        <p>اختر صورة لعرضها بحجم أكبر، مع الاطلاع على مصدرها وترخيصها.</p>
+    </header>
+    <div class="gallery-grid">
+        @foreach ($exhibit->gallery as $image)
+            <a class="gallery-thumb"
+               href="{{ $image['image_path'] }}"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-gallery-open
+               data-gallery-image="{{ $image['image_path'] }}"
+               data-gallery-alt="{{ $image['alt'] }}"
+               data-gallery-caption="{{ $image['caption'] }}"
+               data-gallery-credit="{{ $image['credit'] }}"
+               data-gallery-source="{{ $image['source_url'] }}"
+               data-gallery-license="{{ $image['license'] }}"
+               data-gallery-license-url="{{ $image['license_url'] }}">
+                <span class="gallery-thumb-image">
+                    <img src="{{ $image['image_path'] }}" alt="{{ $image['alt'] }}" loading="lazy" decoding="async">
+                    <span class="gallery-zoom" aria-hidden="true">تكبير <span>↗</span></span>
+                </span>
+                <span class="gallery-thumb-caption">{{ $image['caption'] }}</span>
+                <span class="gallery-thumb-credit">{{ $image['credit'] }} · {{ $image['license'] }}</span>
+            </a>
+        @endforeach
+    </div>
+</section>
+
+<dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-dialog-title">
+    <div class="gallery-dialog-panel">
+        <header class="gallery-dialog-header">
+            <div>
+                <p class="section-kicker">MUSEUM IMAGE VIEWER</p>
+                <h2 id="gallery-dialog-title">عرض الصورة</h2>
+            </div>
+            <button class="gallery-close" type="button" data-gallery-close aria-label="إغلاق معرض الصور">×</button>
+        </header>
+        <div class="gallery-dialog-image-wrap">
+            <img id="gallery-dialog-image" src="" alt="">
+        </div>
+        <div class="gallery-dialog-details">
+            <p id="gallery-dialog-caption" class="gallery-dialog-caption"></p>
+            <p class="gallery-dialog-attribution">
+                <span>الصورة:</span> <span id="gallery-dialog-credit"></span>
+                <span class="gallery-dialog-separator">·</span>
+                <a id="gallery-dialog-source" href="#" target="_blank" rel="noopener noreferrer">صفحة المصدر</a>
+                <span class="gallery-dialog-separator">·</span>
+                <a id="gallery-dialog-license" href="#" target="_blank" rel="noopener noreferrer">الترخيص</a>
+            </p>
+        </div>
+        <footer class="gallery-dialog-controls">
+            <button type="button" data-gallery-prev>الصورة السابقة ←</button>
+            <span id="gallery-dialog-counter" aria-live="polite"></span>
+            <button type="button" data-gallery-next>→ الصورة التالية</button>
+        </footer>
+    </div>
+</dialog>
+@endif
+
+@if ($relatedExhibits->isNotEmpty())
+<section class="related-exhibits section-shell" aria-labelledby="related-title">
+    <header class="feature-section-heading">
+        <p class="section-kicker">KEEP EXPLORING <span>· اكتشف المزيد</span></p>
+        <h2 id="related-title">معروضات قد تهمك</h2>
+        <p>تابع رحلتك مع ابتكارات وأفكار ترتبط بهذه القطعة.</p>
+    </header>
+    <div class="related-grid">
+        @foreach ($relatedExhibits as $related)
+            <a class="related-card" href="{{ route('exhibits.show', $related->id) }}">
+                <span class="related-card-image">
+                    @if ($related->image_path)
+                        @php
+                            $relatedImageUrl = str_starts_with($related->image_path, 'http://') || str_starts_with($related->image_path, 'https://')
+                                ? $related->image_path
+                                : asset($related->image_path);
+                        @endphp
+                        <img src="{{ $relatedImageUrl }}" alt="{{ $related->title }}" loading="lazy" decoding="async">
+                    @else
+                        <span class="placeholder-glyph" aria-hidden="true">M</span>
+                    @endif
+                </span>
+                <span class="related-card-copy">
+                    <span class="type-badge {{ $related->exhibit_type === 'speculative' ? 'type-speculative' : 'type-historical' }}">
+                        {{ $related->exhibit_type === 'speculative' ? 'تصور مستقبلي' : 'ابتكار تاريخي' }}
+                    </span>
+                    <strong>{{ $related->title }}</strong>
+                    <span class="related-card-link">اكتشف القطعة ←</span>
+                </span>
+            </a>
+        @endforeach
+    </div>
+</section>
+@endif
+
 <section class="detail-return section-shell">
     <a class="button button-primary" href="{{ route('exhibits.index') }}#exhibits">العودة إلى قاعة المعروضات <span aria-hidden="true">←</span></a>
 </section>
