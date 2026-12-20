@@ -189,6 +189,9 @@
                                 ? $related->image_path
                                 : asset($related->image_path);
                         @endphp
+                        @if (str_starts_with($relatedImageUrl, 'https://commons.wikimedia.org/wiki/Special:FilePath/'))
+                            @php $relatedImageUrl .= '?width=500'; @endphp
+                        @endif
                         <img src="{{ $relatedImageUrl }}" alt="{{ $related->title }}" loading="lazy" decoding="async">
                     @else
                         <span class="placeholder-glyph" aria-hidden="true">M</span>
