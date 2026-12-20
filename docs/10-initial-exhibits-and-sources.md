@@ -88,7 +88,27 @@
 - المنشئ: Prototyperspective (صورة رقمية مولدة باستخدام Stable Diffusion).
 - الترخيص: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 
-## 6. سياسة استخدام الصور
+## 6. الشبكة العنكبوتية العالمية (World Wide Web)
+
+**نوع القطعة:** تاريخية — **التصنيف:** الإنترنت والويب
+
+- قدّم Tim Berners-Lee مقترحه الأول لنظام الويب في CERN في مارس 1989.
+- أعاد Berners-Lee وRobert Cailliau صياغة المقترح في نوفمبر 1990، وعمل أول خادم ومتصفح وموقع في CERN بنهاية عام 1990.
+- اعتمدت الفكرة على HTML وHTTP وعناوين URL لربط الوثائق وإتاحتها عبر المتصفحات.
+- أتاح CERN برمجيات الويب في المجال العام في 30 أبريل 1993، مما ساعد على انتشارها.
+
+مصادر المعلومات:
+- CERN – The Birth of the Web: https://home.cern/science/computing/the-birth-of-the-web
+- CERN – History of the WorldWideWeb application: https://worldwideweb.cern.ch/history/
+- W3C – History: https://www.w3.org/about/history/
+
+مصدر الصورة وترخيصها:
+- الملف: https://commons.wikimedia.org/wiki/File:CERN_NEXT_Server_2010-07-01.jpg
+- المصور: Henry Mühlpfordt.
+- الترخيص المستخدم: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- ملاحظة: الصورة تعرض حاسوب NeXT المرتبط باستضافة أول خادم ويب، كما هو معروض في CERN؛ وليست لقطة شاشة للصفحة الأولى.
+
+## 7. سياسة استخدام الصور
 
 1. تعرض صفحات القطع اسم صاحب الصورة ورابط صفحة المصدر ورابط الترخيص متى توفرت هذه البيانات.
 2. لا تستخدم صور ذات شروط إعادة استخدام غير واضحة دون مراجعة شروطها.
