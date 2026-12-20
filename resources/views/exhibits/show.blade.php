@@ -131,7 +131,7 @@
                data-gallery-license="{{ $image['license'] }}"
                data-gallery-license-url="{{ $image['license_url'] }}">
                 <span class="gallery-thumb-image">
-                    <img src="{{ $image['image_path'] }}" alt="{{ $image['alt'] }}" loading="lazy" decoding="async">
+                    <img src="{{ $image['image_path'] }}?width=760" alt="{{ $image['alt'] }}" loading="lazy" decoding="async">
                     <span class="gallery-zoom" aria-hidden="true">تكبير <span>↗</span></span>
                 </span>
                 <span class="gallery-thumb-caption">{{ $image['caption'] }}</span>
@@ -199,6 +199,9 @@
                         {{ $related->exhibit_type === 'speculative' ? 'تصور مستقبلي' : 'ابتكار تاريخي' }}
                     </span>
                     <strong>{{ $related->title }}</strong>
+                    @if ($related->image_credit && $related->image_source_url)
+                        <small class="related-card-attribution">الصورة: <span>{{ $related->image_credit }}</span> · <a href="{{ $related->image_source_url }}" target="_blank" rel="noopener noreferrer">المصدر</a></small>
+                    @endif
                     <span class="related-card-link">اكتشف القطعة ←</span>
                 </span>
             </a>
