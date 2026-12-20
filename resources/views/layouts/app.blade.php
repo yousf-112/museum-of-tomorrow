@@ -6,7 +6,7 @@
     <meta name="description" content="@yield('description', 'متحف المستقبل: اكتشف ابتكارات غيّرت العالم وأفكاراً ترسم الغد.')">
     <meta name="theme-color" content="#07111F">
     <title>@yield('title', 'متحف المستقبل') | Museum of Tomorrow</title>
-    <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=20261220-premium-home-1">
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=20261220-premium-home-2">
 </head>
 <body>
     <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
