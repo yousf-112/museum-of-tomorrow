@@ -19,7 +19,7 @@
 تحقق من الأمور التالية قبل بدء العرض:
 
 - تشغيل Apache وMySQL من XAMPP.
-- التأكد من وجود قاعدة البيانات `museum_of_tomorrow` وسجلاتها الخمسة.
+- التأكد من وجود قاعدة البيانات `museum_of_tomorrow` وسجلات المعروضات الستة بعد تشغيل Seeder الخاص بالشبكة العنكبوتية.
 - فتح نافذة PowerShell داخل مجلد المشروع:
   `C:\Projects\museum-of-tomorrow`.
 - تشغيل الخادم بالأمر `php artisan serve`.
@@ -42,7 +42,7 @@
 افتح `http://127.0.0.1:8000` وأشر إلى:
 - اسم المتحف والهوية البصرية.
 - القسم التمهيدي الذي يشرح فكرة المتحف.
-- قاعة المعروضات والبطاقات الخمس.
+- قاعة المعروضات والبطاقات الست.
 - عنوان كل بطاقة وتصنيفها وملخصها.
 - الشارة التي تميز الابتكار التاريخي عن التصور المستقبلي.
 - بيانات صاحب الصورة والترخيص عند ظهورها.
@@ -88,7 +88,7 @@
 | `app/Models/Exhibit.php` | Model المرتبط بجدول المعروضات. |
 | `database/migrations/*create_exhibits_table.php` | إنشاء جدول المعروضات وحقوله الأساسية. |
 | `database/migrations/*add_image_attribution_to_exhibits_table.php` | إضافة حقول إسناد الصور والتراخيص. |
-| `database/seeders/ExhibitSeeder.php` | إدخال المعروضات الخمس الأولية. |
+| `database/seeders/ExhibitSeeder.php` | إدخال المعروضات الخمس الأساسية. |\n| `database/seeders/WorldWideWebExhibitSeeder.php` | إضافة قطعة الشبكة العنكبوتية العالمية بأمان دون تكرار. |
 | `resources/views/layouts/app.blade.php` | التخطيط العام للترويسة والتذييل واتجاه RTL. |
 | `resources/views/exhibits/index.blade.php` | الصفحة الرئيسية وبطاقات المعروضات. |
 | `resources/views/exhibits/show.blade.php` | صفحة التفاصيل. |
@@ -132,7 +132,7 @@
 
 ### س: ما وظيفة Seeder؟
 
-ج: إدخال بيانات أولية أو تجريبية إلى قاعدة البيانات. يستخدم المشروع `ExhibitSeeder` لإضافة خمس قطع عند تنفيذ `php artisan migrate --seed`.
+ج: إدخال بيانات أولية أو تجريبية إلى قاعدة البيانات. يستخدم المشروع `ExhibitSeeder` لإضافة المعروضات الخمس الأساسية، ثم `WorldWideWebExhibitSeeder` لإضافة الشبكة العنكبوتية العالمية. لإضافة القطعة السادسة وحدها إلى قاعدة موجودة، يُستخدم الأمر `php artisan db:seed --class=WorldWideWebExhibitSeeder`.
 
 ### س: لماذا يوجد جدول واحد فقط؟
 
